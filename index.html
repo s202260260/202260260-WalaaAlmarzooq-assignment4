@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Walaa Almarzooq | Portfolio</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+<header>
+    <h1>Walaa Almarzooq</h1>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+        <button id="theme-toggle" type="button">
+            🌙 Dark Mode
+        </button>
+    </nav>
+</header>
+
+<main>
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            Software Engineering student interested in web development,
+            software design, and building useful applications.
+        </p>
+
+        <p>
+            I enjoy learning new technologies and improving my programming
+            and problem-solving skills.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-filters">
+            <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="software">Software</button>
+            <button class="filter-btn" data-filter="ml">Machine Learning</button>
+        </div>
+
+
+        <!-- Project Sorting - ChatGPT assisted -->
+        <div class="project-sorting">
+            <label for="sort-projects">Sort projects by:</label>
+
+            <select id="sort-projects">
+                <option value="default">Default Order</option>
+                <option value="az">Name: A to Z</option>
+                <option value="za">Name: Z to A</option>
+            </select>
+        </div>
+
+
+        <p id="no-projects" role="status" hidden>
+            No projects match this category. Please try another filter.
+        </p>
+
+        <div class="project-card" data-category="software">
+            <!-- Performance Optimization - ChatGPT assisted -->
+            <img src="assets/images/banking-project.svg"
+                 alt="Banking Management System project"
+                 loading="lazy"
+                 decoding="async">
+                 alt="Banking Management System project">
+
+            <h3>Secure Banking Management System</h3>
+
+            <p>
+                A Java and SQL project for managing bank accounts
+                and transactions.
+            </p>
+        </div>
+
+        <div class="project-card" data-category="ml">            <img src="assets/images/orbit-project.svg"
+                                                                      alt="Orbit Classification System project"
+                                                                      loading="lazy"
+                                                                      decoding="async">
+                 alt="Orbit Classification System project">
+
+            <h3>Orbit Classification System</h3>
+
+            <p>
+                A machine learning project developed using Python
+                to classify orbit data.
+            </p>
+        </div>
+    </section>
+
+    <!-- GitHub API Integration - ChatGPT assisted -->
+    <section id="github-projects">
+        <h2>My GitHub Projects</h2>
+
+        <p>
+            Explore my latest projects directly from GitHub.
+        </p>
+
+        <p id="github-status" role="status">
+            Loading GitHub projects...
+        </p>
+
+        <div id="github-project-list"></div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>Email: s202260260@kfupm.edu.sa</p>
+        <p>LinkedIn: linkedin.com/in/walaa-almarzooq</p>
+
+        <form id="contact-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Walaa Almarzooq. All rights reserved.</p>
+</footer>
+
+</body>
+
+</html>

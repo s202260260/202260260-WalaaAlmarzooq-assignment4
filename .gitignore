@@ -1,0 +1,19 @@
+# IDE files
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# AI evidence files
+conversations/
+artifacts/
+*-ai-evidence.zip
+
+# Environment files
+.env
+.env.local
