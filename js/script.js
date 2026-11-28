@@ -1,11 +1,29 @@
+// Contact form email draft - ChatGPT assisted
 const contactForm = document.querySelector("#contact-form");
 
 contactForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
-    alert("Thank you! Your message has been received.");
+    const name = document.querySelector("#name").value.trim();
+    const email = document.querySelector("#email").value.trim();
+    const message = document.querySelector("#message").value.trim();
 
-    contactForm.reset();
+    if (!name || !email || !message) {
+        alert("Please complete all fields.");
+        return;
+    }
+
+    const subject = encodeURIComponent("Portfolio Contact - " + name);
+
+    const body = encodeURIComponent(
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n\n" +
+        "Message:\n" + message
+    );
+
+    window.location.href =
+        "mailto:s202260260@kfupm.edu.sa?subject=" +
+        subject + "&body=" + body;
 });
 
 
@@ -44,7 +62,6 @@ const projectCards = Array.from(
 );
 const noProjectsMessage = document.querySelector("#no-projects");
 const sortSelect = document.querySelector("#sort-projects");
-const projectsSection = document.querySelector("#projects");
 
 let selectedCategory = "all";
 const originalOrder = [...projectCards];
@@ -72,13 +89,7 @@ function updateProjects() {
             ...originalOrder
         );
     }
-    console.log(
-        "Selected sort:", sortSelect.value,
-        "Sorted projects:",
-        sortedProjects.map(card =>
-            card.querySelector("h3").textContent.trim()
-        )
-    );
+
     // Change project order
     const cardContainer = projectCards[0]?.parentElement;
 
