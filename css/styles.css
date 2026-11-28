@@ -111,6 +111,7 @@ footer {
     padding: 20px;
     background-color: white;
 }
+
 .project-card img {
     width: 100%;
     max-height: 300px;
@@ -118,6 +119,7 @@ footer {
     border-radius: 8px;
     margin-bottom: 15px;
 }
+
 @media (max-width: 768px) {
 
     header {
@@ -313,3 +315,100 @@ body.dark-mode .github-project-card {
 body.dark-mode .github-project-card a {
     color: #90caf9;
 }
+
+/* Technical Skills - ChatGPT assisted */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills-list span {
+    padding: 10px 16px;
+    background-color: #e8edff;
+    color: #2563eb;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+body.dark-mode .skills-list span {
+    background-color: #333;
+    color: #90caf9;
+}
+
+/* Project Sorting Design - ChatGPT assisted */
+.project-sorting {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#sort-projects {
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+    color: #333;
+    font: inherit;
+    cursor: pointer;
+}
+
+body.dark-mode #sort-projects {
+    background-color: #333;
+    color: white;
+    border-color: #555;
+}
+
+/* Interactive Project Details - ChatGPT assisted */
+.project-details {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #ddd;
+}
+
+.project-details summary {
+    color: #2563eb;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px 0;
+}
+
+.project-details h4 {
+    margin: 16px 0 6px;
+}
+
+body.dark-mode .project-details {
+    border-color: #555;
+}
+
+body.dark-mode .project-details summary {
+    color: #90caf9;
+}
+
+/* Contact Links - ChatGPT assisted */
+#contact a {
+    color: #2563eb;
+    overflow-wrap: anywhere;
+}
+
+body.dark-mode #contact a {
+    color: #90caf9;
+}
+
+/* Keyboard Accessibility - ChatGPT assisted */
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 4px;
+}
+
+body.dark-mode :focus-visible {
+    outline-color: #90caf9;
+}
+
